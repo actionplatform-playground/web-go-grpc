@@ -1,0 +1,18 @@
+[project]
+name = "web-go-grpc"
+type = "web"
+stack = "go"
+template = "grpc"
+ci = "github"
+language = "go"
+
+[source_host]
+kind = "github"
+repo = "actionplatform-playground/web-go-grpc"
+
+[release]
+strategy = "semver"
+changelog = "conventional"
+
+[gitflow.protection]
+enforce = true
